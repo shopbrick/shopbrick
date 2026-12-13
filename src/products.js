@@ -1,5 +1,5 @@
 import fs from 'fs-extra';
-import path, {normalize} from 'path';
+import path from 'path';
 import yaml from 'js-yaml';
 import {writeYamlFile, lowercaseKeys, encryptValues} from './utils.js';
 import {convertDescriptionTxtToHtml} from './miniMarkdown.js';
